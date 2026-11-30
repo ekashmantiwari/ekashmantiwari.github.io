@@ -49,9 +49,9 @@
       "title": "“Learning bubble dynamics in viscoelastic fluids: A data-assisted PINN”",
       "venue": "International Conference on Complex Fluids (CompFlu) 2026",
       "authors": [
-        "Aritra Roy",
         "Ayan Mukherjee",
         "Ekashman Tiwari",
+        "Aritra Roy",
         "Mandeep Saini"
       ],
       "abstract": "Keywords: Scientific Machine Learning, Viscoelasticity, Stiff Dynamical Systems, Rayleigh-Plesset equation, PINNs."
